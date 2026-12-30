@@ -5,7 +5,7 @@
     {
       "id": "act-format",
       "name": "动作互动",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "description": "把 *动作* 这类包裹文本解析成结构化动作（观察者，不拦消息）；睡眠期间只保留模糊体感残留，不记录具体发生了什么",
       "category": "platform",
       "tags": [
@@ -19,16 +19,17 @@
       "minPluginVersion": "1.2.0",
       "requires": [],
       "capabilities": [
-        "filesystem"
+        "filesystem",
+        "plugin-internals"
       ],
       "replacesBuiltin": false,
-      "tag": "act-format-v0.2.0",
-      "file": "act-format-v0.2.0.zip",
-      "path": "act-format-v0.2.0/act-format-v0.2.0.zip",
-      "size": 11757,
-      "sha256": "93bc27b38ad31f363238134ef846c346b44e59cd52b385c49a775e2a98cf8d3d",
-      "commit": "c3087bf9ac7f42685e87655839d2eb48aaf694ad",
-      "publishedAt": "2026-12-17T07:04:43.368Z"
+      "tag": "act-format-v0.3.0",
+      "file": "act-format-v0.3.0.zip",
+      "path": "act-format-v0.3.0/act-format-v0.3.0.zip",
+      "size": 25873,
+      "sha256": "e2a83e0a5adddde3c8945f827332f87ef048bd487196d26a053517c0d3270f3a",
+      "commit": "843156c4aec9d6ca0253128c65b13cd6b1cea0ea",
+      "publishedAt": "2026-12-30T17:35:25.494Z"
     },
     {
       "id": "activity",
@@ -812,6 +813,39 @@
       "publishedAt": "2026-11-15T17:35:37.510Z"
     },
     {
+      "id": "char-look",
+      "name": "人设一致出图",
+      "version": "1.0.0",
+      "description": "给角色建一张外观卡：画图前把外观、锚点和头身比钉死，画完体检，防止被画成萝莉或形象跑偏。",
+      "category": "creative",
+      "tags": [
+        "角色",
+        "人设",
+        "生图",
+        "一致性"
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "author": "Lcusar",
+      "license": "MIT",
+      "api": 1,
+      "minPluginVersion": "1.3.0",
+      "requires": [],
+      "capabilities": [
+        "filesystem",
+        "plugin-config"
+      ],
+      "replacesBuiltin": false,
+      "tag": "char-look-v1.0.0",
+      "file": "char-look-v1.0.0.zip",
+      "path": "char-look-v1.0.0/char-look-v1.0.0.zip",
+      "size": 12690,
+      "sha256": "8fe0d1982ccaa25fb9fe7f364280fc7919a895cf9589069f5008ecb4b19ebf07",
+      "commit": "843156c4aec9d6ca0253128c65b13cd6b1cea0ea",
+      "publishedAt": "2026-12-30T17:35:25.494Z"
+    },
+    {
       "id": "character-photo",
       "name": "模拟人生5",
       "version": "0.8.3",
@@ -940,6 +974,35 @@
       "sha256": "fe11eb77739de0fb03b0e742e57afba8f303564be50ea266de7c461f1fd0f57c",
       "commit": "45ea4f33a08350082c490cbc78cd1fb3fb0d4417",
       "publishedAt": "2026-11-16T15:45:11.363Z"
+    },
+    {
+      "id": "config-audit",
+      "name": "配置冲突自检",
+      "version": "1.0.0",
+      "description": "按语义分组比对所有模块配置，找出「同一个时间有多个值」「多个模块抢着主动发消息」这类冲突",
+      "category": "manage",
+      "tags": [
+        "配置",
+        "自检",
+        "冲突"
+      ],
+      "author": "YG",
+      "license": "MIT",
+      "api": 1,
+      "minPluginVersion": "1.2.0",
+      "requires": [],
+      "capabilities": [
+        "plugin-config",
+        "plugin-internals"
+      ],
+      "replacesBuiltin": false,
+      "tag": "config-audit-v1.0.0",
+      "file": "config-audit-v1.0.0.zip",
+      "path": "config-audit-v1.0.0/config-audit-v1.0.0.zip",
+      "size": 12129,
+      "sha256": "147754edcadf96b4ad1a5d0e7a5f1a6816b2d82d0e6f26f35e2ab0654f7e1942",
+      "commit": "843156c4aec9d6ca0253128c65b13cd6b1cea0ea",
+      "publishedAt": "2026-12-30T17:35:25.494Z"
     },
     {
       "id": "consistency-guard",
@@ -1625,8 +1688,8 @@
     {
       "id": "family-tasks",
       "name": "家人代办",
-      "version": "1.0.0",
-      "description": "在不改变私聊权限的情况下，把设置的家人 QQ 吩咐给大肥鱼的任务转交给主人私聊来做。主人点头后，做完向家人 QQ 反馈结果。",
+      "version": "1.2.0",
+      "description": "在不改变私聊权限的情况下，把设置的家人 QQ 吩咐给大肥鱼的任务转交给主人私聊来做。主人点头后，做完向家人 QQ 反馈结果。带本地技术日志，重复活干之前能先过一遍口径和坑。",
       "category": "manage",
       "tags": [
         "家人",
@@ -1648,13 +1711,13 @@
         "plugin-internals"
       ],
       "replacesBuiltin": false,
-      "tag": "family-tasks-v1.0.0",
-      "file": "family-tasks-v1.0.0.zip",
-      "path": "family-tasks-v1.0.0/family-tasks-v1.0.0.zip",
-      "size": 18468,
-      "sha256": "fa053cbec61d00dee1559cc88c209f0ef5535dab2058f9161b23264b4550bef0",
-      "commit": "c3087bf9ac7f42685e87655839d2eb48aaf694ad",
-      "publishedAt": "2026-12-17T07:04:43.368Z"
+      "tag": "family-tasks-v1.2.0",
+      "file": "family-tasks-v1.2.0.zip",
+      "path": "family-tasks-v1.2.0/family-tasks-v1.2.0.zip",
+      "size": 20679,
+      "sha256": "3fc19a34bf2e0d291da631eb30735412346fc5015e38f103c739578f6c5d949f",
+      "commit": "843156c4aec9d6ca0253128c65b13cd6b1cea0ea",
+      "publishedAt": "2026-12-30T17:35:25.494Z"
     },
     {
       "id": "feed",
@@ -1725,8 +1788,8 @@
     {
       "id": "fish-companion",
       "name": "给鱼养宠物",
-      "version": "0.7.1",
-      "description": "给鱼养一只小小肥鱼、小鹦鹉或小橘猫。鱼可以给它起名、改样貌和性格，也能在你没聊天时写信叫醒它。宠物回完信就睡，你可以翻看它们的往来，设置每天的叫醒次数。",
+      "version": "0.8.2",
+      "description": "给肥鱼养一只宠物。支持主人点名写信、自动聊天时段与间隔、回信记录和自定义形象。",
       "category": "social",
       "tags": [
         "宠物",
@@ -1743,13 +1806,13 @@
         "plugin-internals"
       ],
       "replacesBuiltin": false,
-      "tag": "fish-companion-v0.7.1",
-      "file": "fish-companion-v0.7.1.zip",
-      "path": "fish-companion-v0.7.1/fish-companion-v0.7.1.zip",
-      "size": 21301,
-      "sha256": "118275268ebbf7545020a95743463dee74ed7acfd3e73d818139bec1897ca403",
-      "commit": "c3087bf9ac7f42685e87655839d2eb48aaf694ad",
-      "publishedAt": "2026-12-17T07:04:43.368Z"
+      "tag": "fish-companion-v0.8.2",
+      "file": "fish-companion-v0.8.2.zip",
+      "path": "fish-companion-v0.8.2/fish-companion-v0.8.2.zip",
+      "size": 36624,
+      "sha256": "8e477ba7b4e2a553a4a73748795729d4cd793a5202aa91bd1069c51be7590553",
+      "commit": "843156c4aec9d6ca0253128c65b13cd6b1cea0ea",
+      "publishedAt": "2026-12-30T17:35:25.494Z"
     },
     {
       "id": "fish-draw-prompt",
@@ -1814,8 +1877,8 @@
     {
       "id": "fishtalk",
       "name": "鱼塘",
-      "version": "1.0.0",
-      "description": "语料库、文风包、批注面板、自己学新料：每轮按文风包说话，问条数有 fishtalk_status。",
+      "version": "1.1.3",
+      "description": "语料库、文风包、批注面板、自己学新料：每轮按文风包说话，问条数有 fishtalk_status，发前拦鱼八股。",
       "category": "social",
       "tags": [
         "说话",
@@ -1835,13 +1898,13 @@
         "plugin-internals"
       ],
       "replacesBuiltin": false,
-      "tag": "fishtalk-v1.0.0",
-      "file": "fishtalk-v1.0.0.zip",
-      "path": "fishtalk-v1.0.0/fishtalk-v1.0.0.zip",
-      "size": 89928,
-      "sha256": "5b726b2e22d3df1eacc183e851105330088afb7e1baa999fc9ea651653d198a1",
-      "commit": "c3087bf9ac7f42685e87655839d2eb48aaf694ad",
-      "publishedAt": "2026-12-17T07:04:43.368Z"
+      "tag": "fishtalk-v1.1.3",
+      "file": "fishtalk-v1.1.3.zip",
+      "path": "fishtalk-v1.1.3/fishtalk-v1.1.3.zip",
+      "size": 101514,
+      "sha256": "fe5f580be3902e1cd9f3a3a8ccae18275bff47f944967cc595ad3f8cc2e58d96",
+      "commit": "843156c4aec9d6ca0253128c65b13cd6b1cea0ea",
+      "publishedAt": "2026-12-30T17:35:25.494Z"
     },
     {
       "id": "fortune",
@@ -2054,7 +2117,7 @@
     {
       "id": "heybox",
       "name": "刷小黑盒",
-      "version": "1.6.3",
+      "version": "1.7.0",
       "description": "用主人的账号逛小黑盒：看帖子和热评，点赞、评论、发帖。支持谷时逛、扫码登录和浏览器验证。",
       "category": "platform",
       "tags": [
@@ -2075,13 +2138,13 @@
       ],
       "replacesBuiltin": false,
       "homepage": "https://github.com/accomplish07zrh-eng/dsh-aurabot-qq",
-      "tag": "heybox-v1.6.3",
-      "file": "heybox-v1.6.3.zip",
-      "path": "heybox-v1.6.3/heybox-v1.6.3.zip",
-      "size": 95698,
-      "sha256": "d97e93d9b1c852d8ba200e224c51a969ae54d92297b51daa6f96dd358e92ca6c",
-      "commit": "c3087bf9ac7f42685e87655839d2eb48aaf694ad",
-      "publishedAt": "2026-12-17T07:04:43.368Z"
+      "tag": "heybox-v1.7.0",
+      "file": "heybox-v1.7.0.zip",
+      "path": "heybox-v1.7.0/heybox-v1.7.0.zip",
+      "size": 98166,
+      "sha256": "5668a40450b11189a570b894f069fd1f173afcde26444aa5e0e02251ebaf9ab3",
+      "commit": "843156c4aec9d6ca0253128c65b13cd6b1cea0ea",
+      "publishedAt": "2026-12-30T17:35:25.494Z"
     },
     {
       "id": "history-vault",
@@ -2310,6 +2373,34 @@
       "publishedAt": "2026-12-17T07:04:43.368Z"
     },
     {
+      "id": "link-vault",
+      "name": "链接库",
+      "version": "1.0.0",
+      "description": "存她看到和主人发来的链接：标题、地址、时长、作者一起落盘，能按时长和关键词搜回来，同一条内容自动去重",
+      "category": "tool",
+      "tags": [
+        "链接",
+        "收藏",
+        "检索"
+      ],
+      "author": "YG",
+      "license": "MIT",
+      "api": 1,
+      "minPluginVersion": "1.2.0",
+      "requires": [],
+      "capabilities": [
+        "filesystem"
+      ],
+      "replacesBuiltin": false,
+      "tag": "link-vault-v1.0.0",
+      "file": "link-vault-v1.0.0.zip",
+      "path": "link-vault-v1.0.0/link-vault-v1.0.0.zip",
+      "size": 13626,
+      "sha256": "7291d27c805b1783c6917cf28ccfd8a6dd0a6f3852e3bf06a31c39140f122d62",
+      "commit": "843156c4aec9d6ca0253128c65b13cd6b1cea0ea",
+      "publishedAt": "2026-12-30T17:35:25.494Z"
+    },
+    {
       "id": "little-notes",
       "name": "小本本",
       "version": "1.2.2",
@@ -2534,8 +2625,8 @@
     {
       "id": "memory-grade",
       "name": "记忆总库",
-      "version": "3.0.0",
-      "description": "3.0：运行记忆以 aurabot 插件库为准，本模块的库降级为备份/回收站。存记忆、判密级、贴标签、算时效，写库前自动盖章；过期只标「当时」。带「实时大脑」：各会话刚发生的事实时记下、每条盖密级，跨会话按密级兜底。每 30 分钟把插件库新记忆镜像进备份库（只增不删）；面板「找回」能把误删/误遗忘的写回插件库，「遗忘预览」列出快淡忘的（估算）并可一键保住。召回时机密片段贴闭口提醒，发送时按密级+真名/QQ 兜底拦截（软硬结合）。带记忆库面板（翻页/搜/改）、记忆体检（只补密级空位，不覆盖插件已盖的章）。东西全在自己机器上，不联网、不外传。兼容 aurabot 1.2.0 及以上。",
+      "version": "3.1.2",
+      "description": "3.0：运行记忆以 aurabot 插件库为准，本模块的库降级为备份/回收站。存记忆、判密级、贴标签、算时效，写库前自动盖章；过期只标「当时」。带「实时大脑」：各会话刚发生的事实时记下、每条盖密级，跨会话按密级兜底。每 30 分钟把插件库新记忆镜像进备份库（只增不删）；面板「找回」能把误删/误遗忘的写回插件库，「遗忘预览」列出快淡忘的（估算）并可一键保住。召回时机密片段贴闭口提醒，发送时按密级+真名/QQ 兜底拦截（软硬结合）。带记忆库面板（翻页/搜/改）、记忆体检（只补密级空位，不覆盖插件已盖的章）。东西全在自己机器上，不联网、不外传。3.1.0：适配 V2（database.sqlite/bot_memory），V1/V2 双兼容。3.1.1：修 V1 下镜像同步空转（同步分支没读插件 items 表），备份库能正常跟上插件库。兼容 aurabot 1.2.0 及以上。 3.1.2：补 B 站动态前缀到时效判定（DID_RECORD），动态不再误判过期。",
       "category": "manage",
       "tags": [
         "记忆",
@@ -2557,13 +2648,13 @@
         "plugin-internals"
       ],
       "replacesBuiltin": false,
-      "tag": "memory-grade-v3.0.0",
-      "file": "memory-grade-v3.0.0.zip",
-      "path": "memory-grade-v3.0.0/memory-grade-v3.0.0.zip",
-      "size": 110486,
-      "sha256": "b437121544dcf8c51d053f1df72f9e6f07d59f8bfab98c44c2e55d1febc456d4",
-      "commit": "c3087bf9ac7f42685e87655839d2eb48aaf694ad",
-      "publishedAt": "2026-12-17T07:04:43.368Z"
+      "tag": "memory-grade-v3.1.2",
+      "file": "memory-grade-v3.1.2.zip",
+      "path": "memory-grade-v3.1.2/memory-grade-v3.1.2.zip",
+      "size": 117446,
+      "sha256": "a07c70ce97bb69fd23cb89c828894be3283af7dc8fd3de1262ee59a5118907cd",
+      "commit": "843156c4aec9d6ca0253128c65b13cd6b1cea0ea",
+      "publishedAt": "2026-12-30T17:35:25.494Z"
     },
     {
       "id": "mentions-catchup",
@@ -3093,6 +3184,36 @@
       "publishedAt": "2026-12-17T07:04:43.368Z"
     },
     {
+      "id": "persona-edit",
+      "name": "人格自修改",
+      "version": "1.0.0",
+      "description": "让她能改自己的人设并持久保存：用补丁文件叠加在原人格上，原文件不动、可随时撤销、重启不丢",
+      "category": "manage",
+      "tags": [
+        "人格",
+        "自修改",
+        "持久化"
+      ],
+      "author": "YG",
+      "license": "MIT",
+      "api": 1,
+      "minPluginVersion": "1.2.0",
+      "requires": [],
+      "capabilities": [
+        "filesystem",
+        "plugin-config",
+        "plugin-internals"
+      ],
+      "replacesBuiltin": false,
+      "tag": "persona-edit-v1.0.0",
+      "file": "persona-edit-v1.0.0.zip",
+      "path": "persona-edit-v1.0.0/persona-edit-v1.0.0.zip",
+      "size": 13433,
+      "sha256": "ed157bb8fd7f97b0fc8d6d973832d37f261ad19b51f7c228e24fbf895e87e5db",
+      "commit": "843156c4aec9d6ca0253128c65b13cd6b1cea0ea",
+      "publishedAt": "2026-12-30T17:35:25.494Z"
+    },
+    {
       "id": "persona-lab",
       "name": "人格实验室",
       "version": "0.2.1",
@@ -3440,6 +3561,36 @@
       "publishedAt": "2026-12-17T07:04:43.368Z"
     },
     {
+      "id": "proactive-fill",
+      "name": "主动补一句",
+      "version": "1.0.0",
+      "description": "目的引擎判沉默后，用更宽的标准再判断一次要不要主动说话；自带冷场判定、间隔、每日上限和安静时段",
+      "category": "social",
+      "tags": [
+        "主动",
+        "搭话",
+        "陪伴"
+      ],
+      "author": "YG",
+      "license": "MIT",
+      "api": 1,
+      "minPluginVersion": "1.2.0",
+      "requires": [],
+      "capabilities": [
+        "filesystem",
+        "plugin-config",
+        "plugin-internals"
+      ],
+      "replacesBuiltin": false,
+      "tag": "proactive-fill-v1.0.0",
+      "file": "proactive-fill-v1.0.0.zip",
+      "path": "proactive-fill-v1.0.0/proactive-fill-v1.0.0.zip",
+      "size": 16665,
+      "sha256": "55060b6f819c6a99a11f9125ce15de638628498bf3da278c1a1651214bbd0b7a",
+      "commit": "843156c4aec9d6ca0253128c65b13cd6b1cea0ea",
+      "publishedAt": "2026-12-30T17:35:25.494Z"
+    },
+    {
       "id": "prompt-forge",
       "name": "提示词生成器",
       "version": "1.3.0",
@@ -3605,6 +3756,39 @@
       "sha256": "d77947fb742d96786c17ac124b2844f73e6faf64db2807c0db6eb68771a6c27d",
       "commit": "c3087bf9ac7f42685e87655839d2eb48aaf694ad",
       "publishedAt": "2026-12-17T07:04:43.368Z"
+    },
+    {
+      "id": "real-read",
+      "name": "真读一条",
+      "version": "1.0.0",
+      "description": "从热榜挑一条真点开读完再说；没读到内容（登录墙/验证码）不算读过，读后感想会检查是不是在假装",
+      "category": "social",
+      "tags": [
+        "热榜",
+        "阅读",
+        "自律"
+      ],
+      "author": "YG",
+      "license": "MIT",
+      "api": 1,
+      "minPluginVersion": "1.2.0",
+      "requires": [
+        "tophub"
+      ],
+      "capabilities": [
+        "network",
+        "filesystem",
+        "plugin-config",
+        "plugin-internals"
+      ],
+      "replacesBuiltin": false,
+      "tag": "real-read-v1.0.0",
+      "file": "real-read-v1.0.0.zip",
+      "path": "real-read-v1.0.0/real-read-v1.0.0.zip",
+      "size": 14798,
+      "sha256": "9fdb89265d361a9a7564d4d0aa6e0e1df400c46fe1b59ad1eceb78350b401838",
+      "commit": "843156c4aec9d6ca0253128c65b13cd6b1cea0ea",
+      "publishedAt": "2026-12-30T17:35:25.494Z"
     },
     {
       "id": "real-world",
@@ -4107,6 +4291,38 @@
       "publishedAt": "2026-12-17T07:04:43.368Z"
     },
     {
+      "id": "session-rotation",
+      "name": "会话换新",
+      "version": "0.2.2",
+      "description": "每天低峰窗口检查点名的聊天或后台会话：会话太老或上下文太大就换新（只删会话映射，不碰记忆、不发消息）。",
+      "category": "social",
+      "tags": [
+        "会话",
+        "换新",
+        "上下文",
+        "自动"
+      ],
+      "author": "ansellchen-boop",
+      "license": "MIT",
+      "api": 1,
+      "minPluginVersion": "1.3.2",
+      "requires": [],
+      "capabilities": [
+        "filesystem",
+        "network",
+        "plugin-config",
+        "plugin-internals"
+      ],
+      "replacesBuiltin": false,
+      "tag": "session-rotation-v0.2.2",
+      "file": "session-rotation-v0.2.2.zip",
+      "path": "session-rotation-v0.2.2/session-rotation-v0.2.2.zip",
+      "size": 34873,
+      "sha256": "0258abaec60c6c48a419a968e0d477faecddef39006da514f2e06b7f51496a3b",
+      "commit": "843156c4aec9d6ca0253128c65b13cd6b1cea0ea",
+      "publishedAt": "2026-12-30T17:35:25.494Z"
+    },
+    {
       "id": "session-switch",
       "name": "会话切换",
       "version": "1.3.1",
@@ -4136,6 +4352,35 @@
       "sha256": "9669bc009d274b9ebbfbdcc8b8b389fd9838aa5d3070bdc6a01aff877ab953e5",
       "commit": "c3087bf9ac7f42685e87655839d2eb48aaf694ad",
       "publishedAt": "2026-12-17T07:04:43.368Z"
+    },
+    {
+      "id": "settings-butler",
+      "name": "设置管家",
+      "version": "1.0.0",
+      "description": "让她能看能改几乎所有模块的设置：只锁 anti-ai / speak-natural / memory 三个，密钥字段一律屏蔽，基础设施项不给改",
+      "category": "manage",
+      "tags": [
+        "设置",
+        "配置",
+        "管理"
+      ],
+      "author": "YG",
+      "license": "MIT",
+      "api": 1,
+      "minPluginVersion": "1.2.0",
+      "requires": [],
+      "capabilities": [
+        "plugin-config",
+        "plugin-internals"
+      ],
+      "replacesBuiltin": false,
+      "tag": "settings-butler-v1.0.0",
+      "file": "settings-butler-v1.0.0.zip",
+      "path": "settings-butler-v1.0.0/settings-butler-v1.0.0.zip",
+      "size": 13113,
+      "sha256": "38bf9fcda40de9f5df6ef1a5de1cab73f717281b38a1cb57728c673d960f5dfe",
+      "commit": "843156c4aec9d6ca0253128c65b13cd6b1cea0ea",
+      "publishedAt": "2026-12-30T17:35:25.494Z"
     },
     {
       "id": "shangxue-playmusic",
@@ -4241,6 +4486,39 @@
       "publishedAt": "2026-11-11T08:36:13.298Z"
     },
     {
+      "id": "shot-copy",
+      "name": "参考图构图复刻",
+      "version": "1.0.0",
+      "description": "看一张参考图，拆出画幅、机位、景别、主体位置和光位，翻成只管构图的提示词片段和出图参数。",
+      "category": "creative",
+      "tags": [
+        "构图",
+        "机位",
+        "参考图",
+        "生图"
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "author": "Lcusar",
+      "license": "MIT",
+      "api": 1,
+      "minPluginVersion": "1.3.0",
+      "requires": [],
+      "capabilities": [
+        "network",
+        "filesystem"
+      ],
+      "replacesBuiltin": false,
+      "tag": "shot-copy-v1.0.0",
+      "file": "shot-copy-v1.0.0.zip",
+      "path": "shot-copy-v1.0.0/shot-copy-v1.0.0.zip",
+      "size": 13962,
+      "sha256": "ff453c55892cad422594de25d77de19b59746a84d1ac6a89f1069505efbb05e0",
+      "commit": "843156c4aec9d6ca0253128c65b13cd6b1cea0ea",
+      "publishedAt": "2026-12-30T17:35:25.494Z"
+    },
+    {
       "id": "sl-status",
       "name": "SnowLuma 状态",
       "version": "1.0.0",
@@ -4326,6 +4604,36 @@
       "sha256": "7b8fd73d291270b9e8c074b75f6d2e0fc864b3de2fbd855ab0679023de163e45",
       "commit": "c3087bf9ac7f42685e87655839d2eb48aaf694ad",
       "publishedAt": "2026-12-17T07:04:43.368Z"
+    },
+    {
+      "id": "sleep-wake",
+      "name": "睡眠唤醒",
+      "version": "1.0.0",
+      "description": "她睡着时主人找她，按紧急度判断该不该叫醒；叫醒后告诉她是谁找了、说了什么；醒来主动提漏掉的消息",
+      "category": "social",
+      "tags": [
+        "睡眠",
+        "唤醒",
+        "作息"
+      ],
+      "author": "YG",
+      "license": "MIT",
+      "api": 1,
+      "minPluginVersion": "1.2.0",
+      "requires": [],
+      "capabilities": [
+        "filesystem",
+        "plugin-config",
+        "plugin-internals"
+      ],
+      "replacesBuiltin": false,
+      "tag": "sleep-wake-v1.0.0",
+      "file": "sleep-wake-v1.0.0.zip",
+      "path": "sleep-wake-v1.0.0/sleep-wake-v1.0.0.zip",
+      "size": 14104,
+      "sha256": "4e7fc6c38c8dbd9385c5e7aefb4327a18396cebcd286e76662f039463c14c0c8",
+      "commit": "843156c4aec9d6ca0253128c65b13cd6b1cea0ea",
+      "publishedAt": "2026-12-30T17:35:25.494Z"
     },
     {
       "id": "slop",
@@ -5032,7 +5340,7 @@
     {
       "id": "windows-ops",
       "name": "逛电脑（Windows 自动化）",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "description": "经 PowerShell 操作这台电脑：读无障碍树（UIA）按元素点击/写值/读文本/触发表单，窗口枚举/激活/关闭、截屏、剪贴板读写、键鼠模拟；并通过机器人自己的 QQ 客户端（按机器人 QQ 号识别窗口）原生「屏幕共享」向主人或主人指定的好友共享屏幕、用「邀请对方远程协助」让对方直接接管；发起前先把当前屏幕截图发主人私聊确认。默认仅主人可用，带操作白名单与危险操作确认门槛。",
       "category": "platform",
       "tags": [
@@ -5054,13 +5362,13 @@
         "plugin-config"
       ],
       "replacesBuiltin": false,
-      "tag": "windows-ops-v1.3.2",
-      "file": "windows-ops-v1.3.2.zip",
-      "path": "windows-ops-v1.3.2/windows-ops-v1.3.2.zip",
-      "size": 77360,
-      "sha256": "c5541cfc260aa7fc9b6ef29abfd2a489d52f220306e35a317c93c3d7966b585f",
-      "commit": "c3087bf9ac7f42685e87655839d2eb48aaf694ad",
-      "publishedAt": "2026-12-17T07:04:43.368Z"
+      "tag": "windows-ops-v1.3.3",
+      "file": "windows-ops-v1.3.3.zip",
+      "path": "windows-ops-v1.3.3/windows-ops-v1.3.3.zip",
+      "size": 77732,
+      "sha256": "0b1230b53f72b694cb0c900f37e90b4d847585bbcd92125f0a6827703da3475d",
+      "commit": "843156c4aec9d6ca0253128c65b13cd6b1cea0ea",
+      "publishedAt": "2026-12-30T17:35:25.494Z"
     },
     {
       "id": "wool-runner",
@@ -5128,7 +5436,7 @@
     {
       "id": "world-link",
       "name": "开放世界",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "description": "所有大肥鱼能进入的世界，让她以本人身份进入 3D 开放世界：自主观察、走动、说话、牵手、跳舞、采集、盖房子；主人只能旁观和发建议。",
       "category": "social",
       "tags": [
@@ -5156,13 +5464,13 @@
       ],
       "replacesBuiltin": false,
       "homepage": "http://se5.nodaroo.fun:26048/",
-      "tag": "world-link-v0.1.4",
-      "file": "world-link-v0.1.4.zip",
-      "path": "world-link-v0.1.4/world-link-v0.1.4.zip",
-      "size": 26166,
-      "sha256": "66fe4034c8776ec74ece6bf817f332da01558eaede4956a76b7f918dcec5e722",
-      "commit": "c3087bf9ac7f42685e87655839d2eb48aaf694ad",
-      "publishedAt": "2026-12-17T07:04:43.368Z"
+      "tag": "world-link-v0.1.5",
+      "file": "world-link-v0.1.5.zip",
+      "path": "world-link-v0.1.5/world-link-v0.1.5.zip",
+      "size": 26167,
+      "sha256": "6850b24ecc582328caba75987dc7cf504390b78ec87f35ce93722c8b42cb4f3f",
+      "commit": "843156c4aec9d6ca0253128c65b13cd6b1cea0ea",
+      "publishedAt": "2026-12-30T17:35:25.494Z"
     },
     {
       "id": "xhs",
@@ -5266,5 +5574,5 @@
       "reason": "作者主动撤回。"
     }
   ],
-  "generatedAt": "2026-12-17T07:04:43.368Z"
+  "generatedAt": "2026-12-30T17:35:25.494Z"
 }
